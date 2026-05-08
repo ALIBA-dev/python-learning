@@ -1,0 +1,4 @@
+AppData
+*.db
+__pycache__
+.git
